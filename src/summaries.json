@@ -1,0 +1,582 @@
+{
+ "playwright-interactive": [
+  [
+   "3uyd41"
+  ],
+  "通过 Playwright 操作浏览器与 Electron，调试网页和桌面应用。"
+ ],
+ "create-statusline": [
+  [
+   "1jl6xpj"
+  ],
+  "为 Codex 命令行的底部状态栏添加自定义信息。"
+ ],
+ "imagegen": [
+  [
+   "q50qty"
+  ],
+  "使用图像模型生成或编辑图片，支持参考图和透明背景。"
+ ],
+ "match-settings-to-the-task": [
+  [
+   "1m6ou2b"
+  ],
+  "根据任务需求调整 Codex 设置。"
+ ],
+ "openai-docs": [
+  [
+   "1nrevy6"
+  ],
+  "查阅 OpenAI 官方文档，解答 API、Codex 和 Work 使用问题。"
+ ],
+ "review-agent": [
+  [
+   "18qba5x"
+  ],
+  "只读检查指定代码改动，优先报告缺陷和潜在回归。"
+ ],
+ "skill-creator": [
+  [
+   "6ajojn"
+  ],
+  "创建或更新 Codex 技能，编写说明并组织辅助资源。"
+ ],
+ "skill-installer": [
+  [
+   "5fukpp"
+  ],
+  "从精选列表或 GitHub 仓库安装 Codex 技能。"
+ ],
+ "computer-use": [
+  [
+   "kng5ak"
+  ],
+  "在 Windows 桌面上查看和操作应用程序。"
+ ],
+ "plan": [
+  [
+   "eeiq40"
+  ],
+  "明确任务需求，梳理实施方案和具体步骤。"
+ ],
+ "visualize": [
+  [
+   "14kstmx"
+  ],
+  "创建可视化图表和交互工具，帮助理解数据和概念。"
+ ],
+ "canva-brand-check": [
+  [
+   "1vdd4h9"
+  ],
+  "对照品牌规范检查 Canva 设计中的字体、配色和标识。"
+ ],
+ "canva-branded-presentation": [
+  [
+   "1ivnf2f"
+  ],
+  "根据提纲和品牌规范制作 Canva 演示文稿。"
+ ],
+ "canva-bulk-create": [
+  [
+   "1y8eubb"
+  ],
+  "将表格数据填入品牌模板，批量生成 Canva 设计。"
+ ],
+ "canva-design-feedback": [
+  [
+   "1xw67dd"
+  ],
+  "从布局、字体和视觉层级等方面评审 Canva 设计。"
+ ],
+ "canva-edit-design": [
+  [
+   "1g40896"
+  ],
+  "修改现有 Canva 设计中的文本、图像和布局。"
+ ],
+ "canva-implement-feedback": [
+  [
+   "1ker7kk"
+  ],
+  "读取 Canva 设计的评论并落实评审意见。"
+ ],
+ "canva-resize-for-social-media": [
+  [
+   "b253q4"
+  ],
+  "将同一份 Canva 设计适配多个社交媒体尺寸。"
+ ],
+ "canva-translate-design": [
+  [
+   "xeees9"
+  ],
+  "将 Canva 设计中的文字翻译到其他语言。"
+ ],
+ "gsap": [
+  [
+   "st1x7j"
+  ],
+  "查询 GSAP 补间和时间线的用法，为 HyperFrames 编写动画。"
+ ],
+ "hyperframes": [
+  [
+   "qn6w2k",
+   "gg2v13"
+  ],
+  "用 HTML 和时间线制作带有动画、字幕和转场的视频。"
+ ],
+ "hyperframes-cli": [
+  [
+   "1345d5v",
+   "1nnq1ai"
+  ],
+  "通过命令行创建、检查、预览和渲染 HyperFrames 视频项目。"
+ ],
+ "hyperframes-registry": [
+  [
+   "8kfhzr",
+   "1fas8g3"
+  ],
+  "将组件库中的模板和动效组件接入 HyperFrames 视频项目。"
+ ],
+ "website-to-hyperframes": [
+  [
+   "122jofe"
+  ],
+  "捕获网站画面，用 HyperFrames 制作网页演示视频。"
+ ],
+ "remotion-best-practices": [
+  [
+   "1ga0tzn",
+   "1c06que"
+  ],
+  "根据具体视频任务选择适用的 Remotion 工具和开发规范。"
+ ],
+ "remotion-captions": [
+  [
+   "12999g5"
+  ],
+  "识别语音并在 Remotion 视频中添加字幕和字幕动画。"
+ ],
+ "remotion-create": [
+  [
+   "d9qtaw"
+  ],
+  "新建 Remotion 视频项目，设置合成和场景。"
+ ],
+ "remotion-docs": [
+  [
+   "1cn412a"
+  ],
+  "查找 Remotion 文档和开发示例。"
+ ],
+ "remotion-interactivity": [
+  [
+   "t4xmef"
+  ],
+  "为 Remotion 视频实现交互内容和可控播放。"
+ ],
+ "remotion-maps": [
+  [
+   "70w2ke"
+  ],
+  "在 Remotion 视频里制作地图和地理动画。"
+ ],
+ "remotion-markup": [
+  [
+   "43bnhh"
+  ],
+  "使用 Remotion 设计文字、画面元素、动画和特效。"
+ ],
+ "remotion-multimedia": [
+  [
+   "1nryift"
+  ],
+  "在 Remotion 项目中用 Mediabunny 处理音视频素材。"
+ ],
+ "remotion-render": [
+  [
+   "1boqfu8"
+  ],
+  "将 Remotion 视频合成渲染成可交付文件。"
+ ],
+ "remotion-saas": [
+  [
+   "rgfwt6"
+  ],
+  "使用 Remotion 构建视频生成应用。"
+ ],
+ "remotion-studio": [
+  [
+   "60j9ng"
+  ],
+  "在 Remotion Studio 中预览和调试视频。"
+ ],
+ "remotion-upgrade": [
+  [
+   "h2b8mp"
+  ],
+  "升级 Remotion 及其相关依赖包。"
+ ],
+ "figma-3d-transforms": [
+  [
+   "2gk35k"
+  ],
+  "在 Figma 中调整图层的透视、深度、三维旋转与倾斜。"
+ ],
+ "figma-add-prototyping": [
+  [
+   "1rgh6bs"
+  ],
+  "在 Figma 原型中配置交互触发器、页面跳转和过渡效果。"
+ ],
+ "figma-code-connect": [
+  [
+   "lvypxl"
+  ],
+  "维护 Figma 组件与代码组件之间的 Code Connect 映射。"
+ ],
+ "figma-code-workflows": [
+  [
+   "ou3p33"
+  ],
+  "将本地项目、HTML 或远程代码仓库导入 Figma。"
+ ],
+ "figma-create-new-file": [
+  [
+   "5n4r7b"
+  ],
+  "创建 Figma 设计文件、FigJam 白板或演示文稿。"
+ ],
+ "figma-design-to-code": [
+  [
+   "s2mp77"
+  ],
+  "读取 Figma 设计上下文，将界面转换成前端代码。"
+ ],
+ "figma-generate-design": [
+  [
+   "1bks7mz"
+  ],
+  "将页面、界面需求或参考图转换成可编辑的 Figma 设计。"
+ ],
+ "figma-generate-diagram": [
+  [
+   "1unpjwp"
+  ],
+  "用 Figma 和 FigJam 生成流程图和关系图。"
+ ],
+ "figma-generate-library": [
+  [
+   "v2ktb2"
+  ],
+  "根据代码项目建立或更新 Figma 设计系统和组件库。"
+ ],
+ "figma-generative-plugins": [
+  [
+   "1w47ija"
+  ],
+  "创建或修改用于自动生成 Figma 设计内容的插件。"
+ ],
+ "figma-implement-motion": [
+  [
+   "fc591h"
+  ],
+  "把 Figma 动画和交互动效转成可用于应用的代码。"
+ ],
+ "figma-shaders": [
+  [
+   "eusuf7"
+  ],
+  "为 Figma 设计创建或调整着色器和视觉效果。"
+ ],
+ "figma-spec": [
+  [
+   "m1kn3e"
+  ],
+  "创建、审阅和编辑 Figma 规格说明，管理相关评论。"
+ ],
+ "figma-swiftui": [
+  [
+   "11x6sbp"
+  ],
+  "在 SwiftUI 代码与 Figma 设计之间转换界面。"
+ ],
+ "figma-use": [
+  [
+   "1yltoct"
+  ],
+  "通过 Figma 插件接口查看或修改图层、样式与组件。"
+ ],
+ "figma-use-figjam": [
+  [
+   "12k0mdo"
+  ],
+  "创建、编辑和检查 FigJam 白板中的内容。"
+ ],
+ "figma-use-motion": [
+  [
+   "1u9znxn"
+  ],
+  "在 Figma 设计中为图层和节点创建或调整动画。"
+ ],
+ "figma-use-slides": [
+  [
+   "1yvc6x8"
+  ],
+  "制作、编辑和检查 Figma Slides 演示文稿。"
+ ],
+ "figma-weave-workflows": [
+  [
+   "1oeudfm"
+  ],
+  "搭建和修改 Figma Weave 工作流，连接 AI 处理节点。"
+ ],
+ "video-understanding": [
+  [
+   "zlh0cs"
+  ],
+  "分析视频画面、动作和声音，提取内容与关键时间点。"
+ ],
+ "documents": [
+  [
+   "1aq0ptp"
+  ],
+  "创建和编辑 Word 文档，处理修订、批注及页面排版。"
+ ],
+ "pdf": [
+  [
+   "1lqee5r"
+  ],
+  "读取、创建和检查 PDF，验证页面布局和渲染效果。"
+ ],
+ "presentations": [
+  [
+   "orwlxm"
+  ],
+  "制作和修改演示文稿，设计幻灯片内容与版式。"
+ ],
+ "excel-live-control": [
+  [
+   "424pai"
+  ],
+  "通过 ChatGPT 加载项操作当前打开的 Excel 工作簿。"
+ ],
+ "spreadsheets": [
+  [
+   "zanp7a"
+  ],
+  "创建、编辑、分析和可视化电子表格，处理公式和图表。"
+ ],
+ "template-creator": [
+  [
+   "1woxjmg"
+  ],
+  "将常用文档、演示文稿和表格整理成可复用的模板技能。"
+ ],
+ "brainstorming": [
+  [
+   "se1ghw"
+  ],
+  "在开始创作或开发前厘清目标，比较方案并确定设计。"
+ ],
+ "dispatching-parallel-agents": [
+  [
+   "17lrzo5"
+  ],
+  "把互不依赖的任务分配给多个 Agent 并行处理。"
+ ],
+ "executing-plans": [
+  [
+   "bngzde"
+  ],
+  "按已写好的实施计划分步执行，并在检查点验证结果。"
+ ],
+ "finishing-a-development-branch": [
+  [
+   "1ck72sb"
+  ],
+  "在开发完成后检查测试，选择合并、提交评审或保留分支。"
+ ],
+ "receiving-code-review": [
+  [
+   "vxxhm"
+  ],
+  "分析代码评审意见，验证建议并落实必要的修改。"
+ ],
+ "requesting-code-review": [
+  [
+   "y8whv"
+  ],
+  "准备代码改动的范围和要求，发起代码评审。"
+ ],
+ "subagent-driven-development": [
+  [
+   "1ievdhv"
+  ],
+  "把开发计划拆成独立任务，安排子 Agent 实施和评审。"
+ ],
+ "systematic-debugging": [
+  [
+   "4rujr6"
+  ],
+  "复现软件故障，寻找根因并验证修复效果。"
+ ],
+ "test-driven-development": [
+  [
+   "1chqed"
+  ],
+  "在实现功能或修复缺陷之前先编写测试。"
+ ],
+ "using-git-worktrees": [
+  [
+   "152q3uw"
+  ],
+  "使用 Git 工作树创建独立的开发目录。"
+ ],
+ "using-superpowers": [
+  [
+   "4km9pw"
+  ],
+  "识别当前任务适合使用的 Superpowers 技能。"
+ ],
+ "verification-before-completion": [
+  [
+   "fo5fk9"
+  ],
+  "在提交或报告完成前运行验证并核对结果。"
+ ],
+ "writing-plans": [
+  [
+   "1m70ix2"
+  ],
+  "将多步需求整理为可执行的开发计划和验证步骤。"
+ ],
+ "writing-skills": [
+  [
+   "c9ww0d"
+  ],
+  "编写、修改和测试新的 Agent 技能。"
+ ],
+ "gsap-core": [
+  [
+   "1r7s1pu"
+  ],
+  "使用 GSAP 核心接口设置补间、动画起止值和缓动。"
+ ],
+ "gsap-frameworks": [
+  [
+   "18cmbu2"
+  ],
+  "在 Vue、Svelte 等框架中集成和管理 GSAP 动画。"
+ ],
+ "gsap-performance": [
+  [
+   "1cxgu5d"
+  ],
+  "优化 GSAP 动画性能，减少布局计算和卡顿。"
+ ],
+ "gsap-plugins": [
+  [
+   "aj9bsk"
+  ],
+  "注册和使用 GSAP 动画插件。"
+ ],
+ "gsap-react": [
+  [
+   "r71d3w"
+  ],
+  "在 React 组件中创建和清理 GSAP 动画。"
+ ],
+ "gsap-scrolltrigger": [
+  [
+   "1g6i6ri"
+  ],
+  "使用 ScrollTrigger 将滚动进度与动画、固定效果联动。"
+ ],
+ "gsap-timeline": [
+  [
+   "k9kyaw"
+  ],
+  "通过 GSAP 时间线控制动画顺序和相对时间。"
+ ],
+ "gsap-utils": [
+  [
+   "c0oz10"
+  ],
+  "使用 GSAP 工具函数进行数值映射、插值和选取。"
+ ],
+ "remotion-to-hyperframes": [
+  [
+   "xb2aol"
+  ],
+  "将已有的 React Remotion 视频合成移植为 HyperFrames HTML。"
+ ],
+ "threejs-animation": [
+  [
+   "zfgtpk"
+  ],
+  "使用 Three.js 设置关键帧、骨骼和形态动画。"
+ ],
+ "threejs-fundamentals": [
+  [
+   "1re40ni"
+  ],
+  "在 Three.js 中设置场景、相机、坐标和渲染器。"
+ ],
+ "threejs-geometry": [
+  [
+   "1xgwlsy"
+  ],
+  "构建和处理 Three.js 几何体与顶点数据。"
+ ],
+ "threejs-interaction": [
+  [
+   "1itpcpz"
+  ],
+  "为 Three.js 添加鼠标、触控、射线检测和相机控制。"
+ ],
+ "threejs-lighting": [
+  [
+   "5g8tx4"
+  ],
+  "在 Three.js 场景中布置灯光、阴影和环境光照。"
+ ],
+ "threejs-loaders": [
+  [
+   "89chcd"
+  ],
+  "为 Three.js 加载模型、纹理和环境资源。"
+ ],
+ "threejs-materials": [
+  [
+   "1v33r1h"
+  ],
+  "设置 Three.js 材质类型、表面反射和外观参数。"
+ ],
+ "threejs-postprocessing": [
+  [
+   "19cco9p"
+  ],
+  "为 Three.js 渲染添加泛光、景深和屏幕特效。"
+ ],
+ "threejs-shaders": [
+  [
+   "1u670ae"
+  ],
+  "使用 GLSL 和 ShaderMaterial 创建自定义着色效果。"
+ ],
+ "threejs-textures": [
+  [
+   "1t7egz"
+  ],
+  "在 Three.js 中设置贴图、UV 坐标与纹理过滤。"
+ ],
+ "threejs-world-generation": [
+  [
+   "fs5u45"
+  ],
+  "根据文字生成可编辑、可自由浏览的 Three.js 三维场景。"
+ ]
+}

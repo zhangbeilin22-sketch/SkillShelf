@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none';form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillShelf · 技能管理器</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<aside>
+  <div class="brand"><svg viewBox="0 0 48 48" width="36" height="36" aria-hidden="true">
+    <defs><linearGradient id="blue" x2="80%" y2="100%"><stop stop-color="#548fff"/><stop offset="1" stop-color="#2d50e6"/></linearGradient></defs>
+    <rect x="1" y="1" width="46" height="46" rx="12" fill="url(#blue)"/>
+    <path d="M8 31l16-8 16 8-16 8z" fill="#92bfff"/><path d="M8 24l16-8 16 8-16 8z" fill="#c7dfff"/><path d="M8 17l16-8 16 8-16 8z" fill="#fff"/>
+  </svg>SkillShelf</div>
+  <div class="rail">
+    <div class="group-label">技能管理</div>
+    <nav id="navigation" aria-label="技能管理"></nav>
+    <div class="divider"></div>
+    <div class="group-label">安装来源</div>
+    <nav id="sources" aria-label="按来源筛选"></nav>
+  </div>
+  <div class="bottom">
+    <button class="folders" data-op="settings"><i data-icon="folder-cog"></i>扫描目录<i data-icon="chevron-right"></i></button>
+    <div class="status" id="status" aria-live="polite">正在扫描本机目录…</div>
+  </div>
+</aside>
+<main>
+  <header>
+    <div class="heading"><h1 id="title">已安装技能</h1><span id="total"></span></div>
+    <div class="actions">
+      <button class="button" id="scan" data-op="scan" title="重新扫描 (F5)"><i data-icon="refresh-cw"></i>重新扫描</button>
+      <button class="button primary" data-op="add"><i data-icon="plus"></i>添加目录</button>
+    </div>
+  </header>
+  <div class="toolbar">
+    <div class="search"><i data-icon="search"></i><input id="search" type="text" autocomplete="off" spellcheck="false" placeholder="搜索技能名称、用途或路径…" aria-label="搜索技能名称、用途或路径"><kbd>Ctrl K</kbd><button data-op="clear" title="清空搜索" hidden><i data-icon="x"></i></button></div>
+    <div class="sortbox">
+      <button id="order" data-op="sort" class="button" aria-haspopup="true" aria-expanded="false"></button>
+      <div id="sortMenu" role="menu" hidden></div>
+    </div>
+    <div class="switch" aria-label="切换视图">
+      <button title="卡片视图" aria-label="卡片视图" data-op="grid"><i data-icon="layout-grid"></i></button>
+      <button title="列表视图" aria-label="列表视图" data-op="list"><i data-icon="list"></i></button>
+    </div>
+  </div>
+  <div class="filter-line">
+    <div id="tabs"></div>
+    <div class="note" id="count"></div>
+  </div>
+  <section id="scroll" aria-label="技能列表" tabindex="-1">
+    <div id="catalog"></div>
+  </section>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script>
+const icons=/*ICONS*/;
+const summaries=/*SUMMARIES*/;
+/*APP*/
+</script>
+</body>
+</html>
