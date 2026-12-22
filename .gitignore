@@ -1,0 +1,10 @@
+.build/
+*.bak
+*.log
+*.exe
+*.zip
+*.user
+.vs/
+Thumbs.db
+.DS_Store
+node_modules/
