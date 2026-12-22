@@ -3,6 +3,7 @@
 <p align="center">在 Windows 上查找、调用和管理本地 Agent 技能。</p>
 <p align="center">
   <a href="https://github.com/zhangbeilin22-sketch/SkillShelf/releases/latest/download/SkillShelf-win-x64.zip"><b>下载 Windows 版</b></a> ·
+  <a href="https://github.com/zhangbeilin22-sketch/SkillShelf/releases/download/v1.0.0/SkillShelf-30s.mp4">30 秒中文演示（MP4）</a> ·
   <a href="https://github.com/zhangbeilin22-sketch/SkillShelf/releases">版本记录</a> ·
   <a href="./使用说明.md">使用说明</a>
 </p>
@@ -12,6 +13,15 @@
 ![SkillShelf 主界面，包含侧栏、用途搜索和技能卡片](docs/home.png)
 
 > 截图和演示中的技能、路径与数量均为示例。程序只展示你电脑里已有的技能，不附带这些示例技能。
+
+<details>
+<summary>查看操作动图 · 搜索「会议纪要」并复制提示词</summary>
+
+![输入会议纪要，找到 meeting-notes，在技能详情中点击复制提示词](docs/search-copy.webp)
+
+[下载完整演示视频](https://github.com/zhangbeilin22-sketch/SkillShelf/releases/download/v1.0.0/SkillShelf-30s.mp4)，含中文旁白和字幕，时长 30 秒。视频使用 HyperFrames 制作。
+
+</details>
 
 ## 开始使用
 
